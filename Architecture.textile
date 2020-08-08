@@ -1,0 +1,101 @@
+**1.  Architectural Representation**
+
+
+This document presents the architecture as a series of views; Logical view - Class diagram, Process view - Activity diagram, Development view - Component view and Physical view - Deployment view . These are views on an underlying Unified Modeling Language (UML) model.
+Before, jumping into the Views, Audience refers to people who will be dealing with the particular view at that time and Area explains what each view achieves.
+
+**1.1  Process View**
+
+* Audience: Developers, Integrators.
+* Area: Non-functional requirements, describes the design’s concurrency and synchronization aspects.
+
+**1.2  Development View**
+
+* Audience: Developers, Testers.
+* Area: Software components, describes the modules and subsystem divisions of the system.
+
+
+**1.4  Physical View**
+
+* Audience: System engineers, Deployment managers.
+* Area: Persistence- describes architecturally significant persistent elements in the data model. Describes the mapping of the software onto the hardware and shows the system’s distributed aspects.
+
+**2.  Architectural Goals and Constraints**
+
+There are some key requirements and system constraints that have a significant bearing on the architecture. They are:
+
+
+**2.1  Server side**
+
+The underlying client OS can be any mobile operating system (Android/IOS/Linux/Windows). jquery and php, takes care of tasks such as browser difference and client/server communication hence all communication with client has to comply with public TCP/IP communication protocol standards.
+
+**2.2  Client side**
+
+Users will be able to access Link only online. Initially, this will be hosted as a standalone application. Clients/users are encouraged to use some of the latest versions of android to achieve full user experience.
+
+**2.3  Persistence**
+All the data will be saved in the remote server.
+
+**2.4  Reliability/Availability**
+
+The system will be subjected to several continuous testing (unit testing, integration testing, system testing) before being deployed to make sure that the system is reliable. These tests will be implemented at every phase of development. The Lamp server can respond to many clients at the same time while maintaining data integrity.
+
+**2.5  Performance**
+
+The system performance depends on available hardware, network and internet connection capabilities. Therefore, actual performance can only be determined after the system is deployed and tested.
+
+**2.6  Development tools**
+The project incorporates many development tools.
+
+Programming: jquery, html and css.
+Database: lamp server.
+Diagrams: draw.io
+Schedule: taiga.io
+
+**1.Use_case **
+
+
+**2.1 Login Activity Diagram**
+
+The following activity diagram explains the relationships between the system, the interface and
+the database when a user of the system tries to login to the system.
+The system and user are initially in an idle state. When the user wishes to log in, they are moved
+to the log in page. The system’s command queue is then populated with the user’s login request.
+The the request handler class then processes the student number entered by the user, and requests to
+check the existence of that user in the database. 
+
+
+
+**2.2 Sign Up Activity Diagram**
+
+The following activity diagram explains the relationship between the user, the internal system and
+the database.
+It depicts the process followed when a user requests to sign up on the system. The user and
+system are currently in an idle state. Upon request of the user, the system redirects the user to
+the sign up page. Once the user enters their details and requests to be registered on the system. The Request handler class then adds new user in the database through php file.The database is then
+updated with the new user, all the relevant details, and the user is authorized to access the
+system with a personal account, then user is redirected to Login screen.
+
+
+
+
+**3. Logical view**
+Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
+
+Class diagram:
+
+
+
+
+**4.  Development View**
+We represented our development view using a component diagram, our app has 3 major components and interfaces. The Android interface which is directly connected to the app as it hosts the app, The app interface that consists of all the app activities and other files, and the finally we have the database component that connects with the app via php.
+
+Component Diagram:
+
+
+**5.Physical View**
+We represented our physical view with a deployment diagram. this diagram describes the connection between the software and hardware nodes of the app. All the source code and other files related to this app will be deployment in an apk format. This app will make connections with mysql database through a web server software (HTTP Apache) all this will be facilitated by an android environment(ie android smartphone) that which will run the application.
+
+Deployment_diagram:
+
+
