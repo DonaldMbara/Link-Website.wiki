@@ -95,7 +95,7 @@ Component Diagram:
 !https://github.com/DonaldMbara/Link-Website/blob/master/wiki/componentdiagram.jpeg!
 
 **5.Physical View**
-We represented our physical view with a deployment diagram. this diagram describes the connection between the software and hardware nodes of the app. All the source code and other files related to this app will be deployment in an apk format. This app will make connections with mysql database through a web server software (HTTP Apache) all this will be facilitated by a web browser(ie android laptop) that which will run the application.
+We represented our physical view with a deployment diagram. this diagram describes the connection between the software and hardware nodes of the app. All the source code and other files related to this app will be deployment in an apk format. This app will make connections with mysql database through a web server software (HTTP Apache) all this will be facilitated by a web browser(ie windows laptop) that which will run the application.
 
 Deployment_diagram:
 
