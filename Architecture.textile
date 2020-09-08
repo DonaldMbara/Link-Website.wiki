@@ -89,6 +89,10 @@ system with a personal account, then user is redirected to messages .
 
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ChatAcivityDiagram.png!
 
+**2.4 Post Activity Diagram**
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/PostsActivityDiagram.jpg!
+
 **3. Logical view**
 Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
 
