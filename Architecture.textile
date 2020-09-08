@@ -87,7 +87,7 @@ system are currently in an idle state. Upon request of the user, the system redi
 updated with the new message, all the relevant details, and the user is authorized to access the
 system with a personal account, then user is redirected to messages .
 
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ChatAcivityDiagram(4).png!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ChatAcivityDiagram (4).png!
 
 **3. Logical view**
 Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
