@@ -86,7 +86,8 @@ It depicts the process followed when a user sends a message on the system. The u
 system are currently in an idle state. Upon request of the user, the system redirects the user message to the chat room after clicking refresh/chat. Once the user enters their message and sends on the system. The send message script then adds new message in the database through php file.The database is then
 updated with the new message, all the relevant details, and the user is authorized to access the
 system with a personal account, then user is redirected to messages .
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ChatAcivityDiagram (4).png!
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ChatAcivityDiagram(4).png!
 
 **3. Logical view**
 Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
