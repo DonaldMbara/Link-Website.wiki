@@ -98,7 +98,8 @@ Our logical view has a class diagram that show the individual classes of the pro
 
 Class diagram:
 
-!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/Documents/UML_MODEL/classDiagram.png!
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/classDiagram.png!
+
 
 !https://github.com/DonaldMbara/Link-Website/blob/master/wiki/class_diagram_latest.svg!
 
