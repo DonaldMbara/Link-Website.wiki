@@ -93,6 +93,21 @@ system with a personal account, then user is redirected to messages .
 
 !https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/PostsActivityDiagram.jpg!
 
+**2.5 View Answers **
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/Viewanswers.jpg!
+
+**2.6 Calendar Book event**
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/Calender.png!
+
+**2.7 Book Appointment**
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ScheduleActivity.jpg!
+
+** 2.8 View Post **
+
+!https://github.com/DonaldMbara/Link-Online-Tutoring-App-/blob/master/Documents/UML_MODEL/ActivityDiagrams/ViewPosts.jpg
+
 **3. Logical view**
 Our logical view has a class diagram that show the individual classes of the project, together with their corresponding functions.
 
